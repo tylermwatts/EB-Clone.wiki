@@ -1,0 +1,1 @@
+I've hit the [mother lode](http://starmen.net/mother2/gameinfo/technical/equations.php).
