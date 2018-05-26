@@ -1,3 +1,0 @@
-Welcome to the EB-Clone wiki!
-
-[About This Project](https://github.com/warpfox/EB-Clone/wiki/About-This-Project)
